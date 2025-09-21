@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppleBox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Шапка сайту -->
+    <header>
+        <div class="container">
+            <h1 class="logo">AppleBox</h1>
+            <nav>
+                <ul>
+                    <li><a href="#services">Послуги</a></li>
+                    <li><a href="#team">Команда</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="cart-field">
+                <button class="cart-toggle" aria-label="Відкрити корзину">
+                    🛒 <span class="cart-count">0</span>
+                </button>
+                <div class="cart-dropdown hidden">
+                    <div class="cart-items"></div>
+                    <div class="cart-footer">
+                        <div class="cart-total">Всього: <span class="total-sum">0</span> грн</div>
+                        <div class="cart-actions">
+                            <button class="clear-cart">Очистити</button>
+                            <button class="checkout">Оформити</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Головний блок -->
+    <section id="hero">
+        <div class="container">
+            <h2>Ласкаво просимо!</h2>
+            <p>AppleBox — українська мережа магазинів техніки Apple та аксесуарів. Ми пропонуємо
+                не просто гаджети, а цілий світ інновацій та сучасного стилю життя. У наших магазинах ви знайдете
+                офіційну техніку Apple — iPhone, iPad, MacBook, Apple Watch, AirPods — а також аксесуари й пристрої від
+                провідних брендів: Dyson, JBL, GoPro, Playstation та інших.
+
+                Наші сервіси включають гарантію, ремонт, Trade-In та професійне налаштування пристроїв. Ми працюємо
+                відкрито й прозоро, сплачуємо податки та розвиваємо мережу, що вже налічує понад 100 торгових точок по
+                всій Україні.
+
+                AppleBox — це місце, де технології стають частиною твого життя, роблячи його простішим, зручнішим і
+                сучаснішим.</p>
+        </div>
+    </section>
+
+    </section>
+    <!-- Послуги -->
+    <section id="services" class="container">
+        <h2>Наші послуги</h2>
+        <div class="services-list">
+            <div class="service" data-price="45,999" data-id="2001">
+                <h3>iPhone 16</h3>
+                <img src="iphone_16.png" alt="iphone_16" class="services-img">
+                <button class="button-1">Придбати</button>
+                <p class="price">45,999</p>
+            </div>
+            <div class="service" data-price="59,699" data-id="4040">
+                <h3>iPhone 16 pro</h3>
+                <img src="iphone-16-pro.png" alt="iphone-16-pro" class="services-img">
+                <button class="button-1">Придбати</button>
+                <p class="price">59,699</p>
+            </div>
+            <div class="service" data-price="67,699" data-id="7071">
+                <h3>iPhone 16 pro max</h3>
+                <img src="iphone-16-pro_max.png" alt="iPhone 16 pro max" class="services-img">
+                <button class="button-1">Придбати</button>
+                <p class="price">67,699</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Команда -->
+    <section id="team" class="container">
+        <h2>Наша команда</h2>
+        <div class="team-list">
+            <div class="team-member">
+
+                <h3>Микола Кахнич</h3>
+                <p>Підприємець</p>
+            </div>
+            <div class="team-member">
+
+                <h3>Олександр Коваленко</h3>
+                <p>Бухгалтер</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакти -->
+    <section id="contact" class="container">
+        <h2>Зв'язатися з нами</h2>
+        <form>
+            <input type="text" placeholder="Ваше ім'я" required>
+            <input type="email" placeholder="Ваш Email" required>
+            <textarea placeholder="Ваше повідомлення" required></textarea>
+            <button type="submit">Відправити</button>
+        </form>
+    </section>
+
+    <!-- Підвал -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Назва компанії. Усі права захищені.</p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
