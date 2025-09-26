@@ -278,8 +278,6 @@ footer p {
 }
 
 .button-1 {
-    display: flex;
-    align-items: flex-start;
     background-color: crimson;
     border-radius: 5px;
     font-size: 14px;
@@ -288,6 +286,7 @@ footer p {
     padding: 5px 10px;
     cursor: pointer;
     transition: all 0.3 ease;
+    margin: 0 auto;
 }
 
 

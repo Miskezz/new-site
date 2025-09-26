@@ -1,3 +1,23 @@
-[{
-    
-}]
+{
+    "devices": [
+        {
+            "id": "device1",
+            "name": "iPhone 16",
+            "price": 45999,
+            "imageUrl": "iphone_16.png"
+        },
+         {
+            "id": "device2",
+            "name": "iPhone 16 pro",
+            "price": 59699,
+            "imageUrl": "iphone-16-pro.png"
+        },
+         {
+            "id": "device3",
+            "name": "iPhone 16 pro max",
+            "price": 67699,
+            "imageUrl": "iphone-16-pro_max.png"
+        }
+       
+    ]
+}
